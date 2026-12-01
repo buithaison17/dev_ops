@@ -17,6 +17,7 @@ jobs:
           java-version: '17'
 
       - name: Test
+        working-directory: ./app
         run: ./gradlew test
 
       - name: Login GHCR
