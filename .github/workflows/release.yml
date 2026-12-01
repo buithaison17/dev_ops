@@ -2,8 +2,12 @@ name: Release image
 
 on:
   push:
-    tags:
-      - 'release-*'
+    branches:
+      - main
+
+  pull_request:
+    branches:
+      - main
 
 jobs:
   image:
